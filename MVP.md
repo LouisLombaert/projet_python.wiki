@@ -1,5 +1,5 @@
 # Description du MVP : 
-## Module chat textuel
+## Module chat textuel :
 
 * Les deux utilisateurs utilisent chacun une interface de type console classique sur un même ordinateur.
 * Tous les messages qui ont été envoyés depuis le début de la discussion seront affiché dans la console de chacun.
