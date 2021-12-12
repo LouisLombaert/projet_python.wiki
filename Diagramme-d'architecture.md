@@ -1,4 +1,4 @@
-# Schéma d'architecture
+# Diagramme d'architecture
 
 ![](https://i.goopics.net/hv4s1i.jpg)
 
